@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.xenoblood97.xenojump",
+    "sha256_cert_fingerprints": ["07:90:05:87:48:DC:51:BD:D9:8C:1F:25:0B:18:C9:6A:50:83:E9:CF:DA:E7:4F:BE:29:DB:1B:A7:62:F7:68:3E"]
+  }
+}]
